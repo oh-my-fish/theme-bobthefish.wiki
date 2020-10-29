@@ -26,30 +26,36 @@ function bobthefish_colors -S -d 'Define a custom bobthefish color scheme'
 
   set -l colorfg $base02
 
-  set -x color_initial_segment_exit     $base05 $base08 --bold
-  set -x color_initial_segment_su       $base05 $base0B --bold
-  set -x color_initial_segment_jobs     $base05 $base0D --bold
+  set -x color_initial_segment_exit     $base01 $base08 --bold
+  set -x color_initial_segment_private  $base01 $base04 --bold
+  set -x color_initial_segment_su       $base01 $base0B --bold
+  set -x color_initial_segment_jobs     $base01 $base0D --bold
 
   set -x color_path                     $base02 $base05
   set -x color_path_basename            $base02 $base06 --bold
-  set -x color_path_nowrite             $base02 $base08
-  set -x color_path_nowrite_basename    $base02 $base08 --bold
+  set -x color_path_nowrite             $base02 $base09
+  set -x color_path_nowrite_basename    $base02 $base09 --bold
 
   set -x color_repo                     $base0B $colorfg
   set -x color_repo_work_tree           $base02 $colorfg --bold
-  set -x color_repo_dirty               $base08 $colorfg
+  set -x color_repo_dirty               $base08 $base05
   set -x color_repo_staged              $base09 $colorfg
 
-  set -x color_vi_mode_default          $base03 $colorfg --bold
+  set -x color_vi_mode_default          $base03 $base05 --bold
   set -x color_vi_mode_insert           $base0B $colorfg --bold
   set -x color_vi_mode_visual           $base09 $colorfg --bold
 
   set -x color_vagrant                  $base0C $colorfg --bold
+  set -x color_k8s                      $base08 $base05 --bold
+  set -x color_aws_vault                $base0D $colorfg --bold
+  set -x color_aws_vault_expired        $base0D $base08 --bold
   set -x color_username                 $base02 $base0D --bold
   set -x color_hostname                 $base02 $base0D
-  set -x color_rvm                      $base08 $colorfg --bold
+  set -x color_rvm                      $base08 $base05 --bold
+  set -x color_nvm                      $base0B $colorfg --bold
   set -x color_virtualfish              $base0D $colorfg --bold
   set -x color_virtualgo                $base0D $colorfg --bold
   set -x color_desk                     $base0D $colorfg --bold
+  set -x color_nix                      $base0D $colorfg --bold
 end
 ```
