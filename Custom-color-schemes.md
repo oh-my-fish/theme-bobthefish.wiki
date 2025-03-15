@@ -9,6 +9,7 @@ function bobthefish_colors -S -d 'Define a custom bobthefish color scheme'
   # Then override everything you want!
   # Note that these must be defined with `set -x`
   set -x color_initial_segment_exit     white red --bold
+  set -x color_initial_segment_private  white black --bold
   set -x color_initial_segment_su       white green --bold
   set -x color_initial_segment_jobs     white blue --bold
 
