@@ -29,12 +29,19 @@ function bobthefish_colors -S -d 'Define a custom bobthefish color scheme'
 
   set -x color_vagrant                  brcyan black
   set -x color_k8s                      magenta white --bold
+  set -x color_aws_vault                blue black --bold        
+  set -x color_aws_vault_expired        blue red --bold
+
   set -x color_username                 white black --bold
   set -x color_hostname                 white black
+
+  set -x color_screen                   brgreen white
+
   set -x color_rvm                      brmagenta black --bold
   set -x color_virtualfish              brblue black --bold
   set -x color_virtualgo                brblue black --bold
   set -x color_desk                     brblue black --bold
+  set -x color_nix                      burble black --bold
 end
 
 ```
